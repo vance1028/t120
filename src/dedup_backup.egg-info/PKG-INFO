@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: dedup-backup
+Version: 0.1.0
+Summary: 本地去重备份工具 - 基于内容定义分块的增量备份
+Author: Dedup Backup Team
+Requires-Python: >=3.8

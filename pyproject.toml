@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dedup-backup"
+version = "0.1.0"
+description = "本地去重备份工具 - 基于内容定义分块的增量备份"
+requires-python = ">=3.8"
+authors = [
+    {name = "Dedup Backup Team"}
+]
+
+[project.scripts]
+ddbackup = "backup_tool.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

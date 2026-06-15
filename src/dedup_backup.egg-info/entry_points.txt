@@ -1,0 +1,2 @@
+[console_scripts]
+ddbackup = backup_tool.cli:main
